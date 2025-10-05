@@ -185,5 +185,6 @@ The script can be easily modified to:
 This script is provided as-is for educational and personal use. Feel free to modify and distribute according to your needs.
 
 ---
+Made with ❤️ by Daud Farzand 
 
 **Happy metadata exploring!** 📸✨
